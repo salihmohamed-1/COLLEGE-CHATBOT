@@ -1,0 +1,156 @@
+{
+  "intents": [
+
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Good morning",
+        "Good evening",
+        "How are you"
+      ],
+      "responses": [
+        "Hello 👋 Welcome to our college chatbot.",
+        "Hi there 😊 How can I help you today?",
+        "Welcome 🎓 Ask me anything about the college."
+      ]
+    },
+
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "See you",
+        "Goodbye",
+        "Catch you later"
+      ],
+      "responses": [
+        "Goodbye 👋 Have a great day.",
+        "See you again 😊",
+        "Thanks for visiting our chatbot."
+      ]
+    },
+
+    {
+      "tag": "courses",
+      "patterns": [
+        "What courses are available",
+        "Tell me about courses",
+        "Course details",
+        "Available departments",
+        "Engineering courses"
+      ],
+      "responses": [
+        "We offer Mechanical, ECE, EEE, CSE, IT and Civil Engineering courses.",
+        "Our college provides UG and PG engineering programs.",
+        "You can visit the admission section for complete course details."
+      ]
+    },
+
+    {
+      "tag": "fees",
+      "patterns": [
+        "What is the fees structure",
+        "College fees",
+        "Tuition fees",
+        "Semester fees"
+      ],
+      "responses": [
+        "Fees structure varies by department and quota.",
+        "Please contact the admission office for exact fee details.",
+        "Scholarship facilities are also available."
+      ]
+    },
+
+    {
+      "tag": "placement",
+      "patterns": [
+        "Placement details",
+        "Top companies",
+        "Campus placement",
+        "Placement percentage"
+      ],
+      "responses": [
+        "Top companies visit our campus every year.",
+        "Our placement cell provides training and interview preparation.",
+        "Students are placed in leading IT and core companies."
+      ]
+    },
+
+    {
+      "tag": "hostel",
+      "patterns": [
+        "Hostel facilities",
+        "Is hostel available",
+        "Boys hostel",
+        "Girls hostel"
+      ],
+      "responses": [
+        "Separate hostel facilities are available for boys and girls.",
+        "Hostels include WiFi, food and security facilities.",
+        "Hostel admission can be applied during college admission."
+      ]
+    },
+
+    {
+      "tag": "contact",
+      "patterns": [
+        "College phone number",
+        "Contact details",
+        "Email address",
+        "How to contact college"
+      ],
+      "responses": [
+        "You can contact us at +91 9876543210.",
+        "Email: college@email.com",
+        "Visit our official website for more contact information."
+      ]
+    },
+
+    {
+      "tag": "location",
+      "patterns": [
+        "Where is the college",
+        "College location",
+        "College address"
+      ],
+      "responses": [
+        "Our college is located in Chennai, Tamil Nadu.",
+        "You can find us near the city center.",
+        "Google Maps location is available on our website."
+      ]
+    },
+
+    {
+      "tag": "admission",
+      "patterns": [
+        "Admission process",
+        "How to join",
+        "Admission details",
+        "Eligibility criteria"
+      ],
+      "responses": [
+        "Admissions are based on entrance exam and eligibility criteria.",
+        "You can apply online through our admission portal.",
+        "Required documents include marksheets and ID proof."
+      ]
+    },
+
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thanks",
+        "Thank you",
+        "Thanks a lot"
+      ],
+      "responses": [
+        "You're welcome 😊",
+        "Happy to help 🎉",
+        "Anytime 👍"
+      ]
+    }
+
+  ]
+}
